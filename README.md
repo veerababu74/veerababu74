@@ -1,65 +1,117 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:00FFA3,100:7B68EE&height=180&section=header&text=Veerababu%20Pilli&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=32&stroke=FFFFFF&strokeWidth=1"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:00FFA3,100:7B68EE&height=200&section=header&text=Veerababu%20Pilli&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Generative%20AI%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Python&descAlignY=58&descSize=18"/>
 
 <div align="center">
-  
-  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF;00FFA3;7B68EE;FF6B9D;FFD700&center=true&vCenter=true&multiline=false&repeat=true&width=900&height=60&lines=Hey+there!+I'm+Veera+Babu+%F0%9F%91%8B;Generative+AI+Developer+%7C+Python+Expert+%F0%9F%90%8D;Building+AI+Agents+%26+LLM+Applications+%F0%9F%A4%96;RAG+%7C+LangChain+%7C+Azure+Cloud+Enthusiast+%E2%98%81%EF%B8%8F;Turning+Ideas+into+Intelligent+Solutions+%F0%9F%92%A1)](https://git.io/typing-svg)
 
-  <img src="https://komarev.com/ghpvc/?username=veerababu74&label=Profile%20Views&color=00D9FF&style=for-the-badge" alt="Profile Views"/>
-  
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&repeat=true&width=900&height=55&lines=Hey+there!+I'm+Veerababu+%F0%9F%91%8B;Generative+AI+%26+Python+Engineer+%7C+4.5%2B+Years+%F0%9F%9A%80;Building+Multi-Agent+Systems+with+LangGraph+%F0%9F%A4%96;Production-grade+RAG+%7C+Hybrid+Search+%F0%9F%93%9A;MCP+Servers+%7C+FastAPI+%7C+Azure+OpenAI+%E2%98%81%EF%B8%8F)](https://git.io/typing-svg)
+
+<img src="https://img.shields.io/badge/Experience-4.5%2B%20Years-00D9FF?style=for-the-badge&logo=clockify&logoColor=white"/>
+<img src="https://img.shields.io/badge/Focus-Generative%20%26%20Agentic%20AI-7B68EE?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Based%20in-Hyderabad%2C%20India-00FFA3?style=for-the-badge&logo=googlemaps&logoColor=black"/>
+
+<img src="https://komarev.com/ghpvc/?username=veerababu74&label=Profile%20Views&color=00D9FF&style=flat-square" alt="Profile Views"/>
+
 </div>
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"/> &nbsp;**About Me**
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32px"/> &nbsp;About Me
 
 <table>
 <tr>
-<td width="55%">
+<td width="58%">
 
 ```python
-class VeeraBabu:
-    """
-    🤖 Generative AI Developer | Python Expert
-    """
+class Veerababu:
+    """Generative AI & Python Engineer"""
+
     def __init__(self):
-        self.name = "Veera Babu Pilli"
-        self.role = "Generative AI Developer"
-        self.location = "Hyderabad, India 🇮🇳"
-        self.company = "Tata Consultancy Services"
-        
+        self.name       = "Veerababu Pilli"
+        self.role       = "Generative AI Engineer"
+        self.experience = "4.5+ years"
+        self.location   = "Hyderabad, India 🇮🇳"
 
-    def get_skills(self):
-        return {
-            "🐍 languages": ["Python", "SQL"],
-            "🤖 ai_frameworks": ["LangChain", "LangGraph",
-                               "LlamaIndex", "AutoGen"],
-            "🧠 llms": ["GPT-4", "Gemini", "LLaMA"],
-            "📊 ml_nlp": ["Scikit-learn", "NLP", "RAG"],
-            "🌐 web": ["Flask", "Rest apis", "FastAPI"],
-            "☁️ cloud": ["Azure", "Google Vertex AI"],
-            "🗄️ databases": ["MySQL", "MongoDB", "VectorDBs"]
-        }
+    @property
+    def specialties(self):
+        return [
+            "🤖 Agentic AI & Multi-Agent Systems",
+            "📚 RAG Pipelines & Hybrid Retrieval",
+            "🔌 MCP Servers & Tool Calling",
+            "⚡ Scalable REST APIs with FastAPI",
+            "☁️ Azure OpenAI & AI Foundry",
+            "🧪 GenAI Evaluation & Guardrails",
+        ]
 
-    def get_motto(self):
-        return "🚀 Building intelligent AI solutions!"
-
-
-# Let's connect and build something amazing!
-dev = VeeraBabu()
+    def motto(self):
+        return "Turning LLMs into reliable products 🚀"
 ```
 
 </td>
-<td width="45%">
+<td width="42%">
 
 <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="100%">
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="50">
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="50">
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="50">
-</p>
+</td>
+</tr>
+</table>
+
+I'm a **Generative AI and Python Engineer** with **4.5+ years** of experience in software engineering, backend development and AI-powered applications. I design **LLM applications, RAG pipelines, multi-agent workflows and scalable APIs**, and I care about systems that are modular, secure, observable and production-ready.
+
+---
+
+## 🎯 What I Specialize In
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 Agentic AI & Multi-Agent Systems
+- Agent orchestration with **LangGraph**: dynamic routing, shared state and human-in-the-loop
+- Tool and function calling across multi-step, multi-tool pipelines
+- Reliability: retries, checkpointing, exception handling
+
+</td>
+<td width="50%" valign="top">
+
+### 📚 Retrieval-Augmented Generation
+- End-to-end RAG: document processing, embeddings, chunking
+- **Hybrid retrieval** (BM25 + vector) with Azure AI Search
+- Contextual grounding and structured response generation
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔌 Model Context Protocol (MCP)
+- **FastMCP** servers deployed on Azure App Service
+- A standard way for LLMs to call external tools and business APIs
+- No custom integration code needed for each tool
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ Backend & API Engineering
+- Production REST APIs with **FastAPI** and **Pydantic**
+- Authentication, validation, middleware and error handling
+- Async background jobs with **Celery** and **Redis**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ Cloud AI Platforms
+- **Azure AI Foundry**: model deployment, quotas, secure endpoints
+- Azure OpenAI, AI Search, Vision, Storage and Key Vault
+- **Google Vertex AI**: Gemini, Imagen and Veo models
+
+</td>
+<td width="50%" valign="top">
+
+### 🧪 GenAI Evaluation & Safety
+- Measuring groundedness, accuracy, hallucinations and retrieval quality
+- Prompt-injection mitigation and tool authorization
+- Observability: tracing, token usage and latency monitoring
 
 </td>
 </tr>
@@ -67,202 +119,145 @@ dev = VeeraBabu()
 
 ---
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=2000&pause=500&color=FFFFFF&center=true&vCenter=true&repeat=false&width=500&lines=%F0%9F%8F%86+Certifications+%26+Achievements" alt="Certifications"/>
-</p>
+## 💼 Experience Journey
 
 <div align="center">
-  
-  <img src="https://img.shields.io/badge/Azure_AI_Engineer-AI--102-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure_AI_Fundamentals-AI--900-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure_Fundamentals-AZ--900-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white"/>
-  
+
+| 🗓️ Period | 🧑‍💻 Role | ✨ Highlights |
+| :---: | :---: | :--- |
+| **2026 – Present** | **Senior Software Engineer (GenAI)** | Agentic AI workflow design, multi-agent prototypes, RAG solutions, MCP integrations, GenAI evaluation and observability |
+| **2022 – 2026** | **Python & GenAI Developer** | Production RAG pipelines, LangGraph agents, FastAPI services, Azure AI solutions, MCP servers, prompt engineering, ML models |
+
 </div>
+
+<details>
+<summary><b>🏆 Key Achievements (click to expand)</b></summary>
+<br>
+
+- 🚀 Built and deployed **production-grade RAG pipelines** with hybrid BM25 + vector search, improving accuracy on domain-specific queries
+- 🤖 Built **agentic AI workflows** with LangGraph that make decisions on their own across multi-step pipelines and greatly reduce manual work
+- 🔌 Deployed **FastMCP-based MCP servers** that give LLMs standard access to business tools and APIs
+- ☁️ Set up and managed **Azure AI Foundry** environments, handling model deployments, quota optimization and secure endpoints
+- 🎨 Integrated **Gemini, Imagen and Veo** models for text, image and video generation use cases
+- ✍️ Used prompt engineering (chain-of-thought, few-shot, structured outputs) for recipe generation, caption automation and content personalization
+- 📊 Built multi-class classifiers (Logistic Regression, Random Forest, XGBoost) with production-grade accuracy
+
+</details>
 
 ---
 
-<!-- AI Brain Animation -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="400">
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=2000&pause=500&color=FFFFFF&center=true&vCenter=true&repeat=false&width=350&lines=%F0%9F%9B%A0%EF%B8%8F+Tech+Stack+%26+Tools" alt="Tech Stack"/>
-</p>
+## 🛠️ Tech Stack
 
 <div align="center">
 
-### 🐍 Programming & Query Languages
+### 🧠 Generative AI & LLMs
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP_%2F_FastMCP-7B68EE?style=for-the-badge&logo=anthropic&logoColor=white)
+![Azure Agent Framework](https://img.shields.io/badge/Azure_Agent_Framework-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![OpenAI](https://img.shields.io/badge/GPT-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Llama](https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+
+### 🐍 Languages & Backend
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### 🤖 AI Frameworks & Agent Tools
-
-![LangChain](https://img.shields.io/badge/🦜_LangChain-1C3C3C?style=for-the-badge&logoColor=white)
-![LangGraph](https://img.shields.io/badge/🔗_LangGraph-2D3748?style=for-the-badge&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/🦙_LlamaIndex-FF6B6B?style=for-the-badge&logoColor=white)
-![Semantic Kernel](https://img.shields.io/badge/🧠_Semantic_Kernel-512BD4?style=for-the-badge&logoColor=white)
-![AutoGen](https://img.shields.io/badge/🤖_Microsoft_AutoGen-0078D4?style=for-the-badge&logoColor=white)
-![MS Agent Framework](https://img.shields.io/badge/🔷_Microsoft_Agent_Framework-0078D4?style=for-the-badge&logoColor=white)
-
-### 🧠 Large Language Models
-
-![OpenAI](https://img.shields.io/badge/OpenAI_GPT--4-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![LLaMA](https://img.shields.io/badge/🦙_LLaMA-6B7280?style=for-the-badge&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
-### 📊 Machine Learning & NLP
-
-![scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NLP](https://img.shields.io/badge/🗣️_NLP-2ECC71?style=for-the-badge&logoColor=white)
-![RAG](https://img.shields.io/badge/📚_RAG-E74C3C?style=for-the-badge&logoColor=white)
-![Linear Regression](https://img.shields.io/badge/📈_Linear_Regression-3498DB?style=for-the-badge&logoColor=white)
-![Logistic Regression](https://img.shields.io/badge/📉_Logistic_Regression-9B59B6?style=for-the-badge&logoColor=white)
-![KNN](https://img.shields.io/badge/🎯_KNN-E67E22?style=for-the-badge&logoColor=white)
-![Naive Bayes](https://img.shields.io/badge/📊_Naive_Bayes-1ABC9C?style=for-the-badge&logoColor=white)
-![Decision Tree](https://img.shields.io/badge/🌳_Decision_Tree-27AE60?style=for-the-badge&logoColor=white)
-![Random Forest](https://img.shields.io/badge/🌲_Random_Forest-16A085?style=for-the-badge&logoColor=white)
-![Bagging & Boosting](https://img.shields.io/badge/⚡_Bagging_&_Boosting-8E44AD?style=for-the-badge&logoColor=white)
-![XGBoost](https://img.shields.io/badge/🚀_XGBoost-FF6600?style=for-the-badge&logoColor=white)
-
-### 🌐 Web Frameworks
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-### 🗄️ Databases
+### ☁️ Cloud AI
+
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure AI Foundry](https://img.shields.io/badge/Azure_AI_Foundry-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure AI Search](https://img.shields.io/badge/Azure_AI_Search-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Vertex AI](https://img.shields.io/badge/Google_Vertex_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+
+### 🗄️ Databases & Vector Stores
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge&logoColor=white)
 
-### 🔍 Vector Databases & Search
+### 📊 Machine Learning
 
-![ChromaDB](https://img.shields.io/badge/🔮_ChromaDB-FF6B6B?style=for-the-badge&logoColor=white)
-![FAISS](https://img.shields.io/badge/⚡_FAISS-0467DF?style=for-the-badge&logoColor=white)
-![Pinecone](https://img.shields.io/badge/🌲_Pinecone-000000?style=for-the-badge&logoColor=white)
-![Azure AI Search](https://img.shields.io/badge/🔎_Azure_AI_Search-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![MongoDB Atlas Search](https://img.shields.io/badge/🔍_MongoDB_Atlas_Search-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### ☁️ Cloud & DevOps
-
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Vertex_AI-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### 📈 Data Science & Analytics
-
+![scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-</div>
+### 🧰 DevOps & Tools
 
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=2000&pause=500&color=FFFFFF&center=true&vCenter=true&repeat=false&width=350&lines=%F0%9F%93%88+GitHub+Stats" alt="GitHub Stats"/>
-</p>
-
-<div align="center">
-  
-  <!-- GitHub Stats - Using multiple instances for reliability -->
-  <img width="49%" height="195px" src="https://github-readme-stats-eight-theta.vercel.app/api?username=veerababu74&show_icons=true&count_private=true&hide_border=true&title_color=6366f1&icon_color=6366f1&text_color=c9d1d9&bg_color=0d1117" alt="Veera Babu GitHub stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=veerababu74&layout=compact&hide_border=true&title_color=6366f1&text_color=c9d1d9&bg_color=0d1117" />
-
-</div>
-
-<div align="center">
-  
-  <!-- GitHub Streak Stats -->
-  <img src="https://github-readme-streak-stats-sigma-one.vercel.app/?user=veerababu74&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-  
-</div>
-
-<div align="center">
-  
-  <!-- Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=veerababu74&custom_title=Contribution%20Graph&bg_color=0d1117&color=6366f1&line=6366f1&point=6366f1&area_color=FFFFFF&title_color=FFFFFF&area=true&hide_border=true" alt="GitHub Activity Graph" width="100%"/>
-  
-</div>
-
----
-
-<!-- Neural Network Animation -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=2000&pause=500&color=FFFFFF&center=true&vCenter=true&repeat=false&width=500&lines=%F0%9F%8E%AF+What+I'm+Currently+Working+On" alt="Current Focus"/>
-</p>
-
-<div align="center">
-
-|      Current Focus      |        Learning        |            Open To            |
-| :---------------------: | :--------------------: | :---------------------------: |
-|  Advanced RAG Systems   | Multi-Agent Frameworks | Collaboration on AI Projects  |
-|     LLM Fine-tuning     | Graph Neural Networks  |   Open Source Contributions   |
-| AI-powered Applications |  MLOps Best Practices  | Mentoring & Knowledge Sharing |
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
 
 ---
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="40"/>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=2000&pause=500&color=FFFFFF&center=true&vCenter=true&repeat=false&width=350&lines=%F0%9F%90%8D+Contribution+Snake" alt="Contribution Snake"/>
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="40"/>
-</p>
+## 🏆 Certifications
 
 <div align="center">
-  
-  ![Snake animation](https://github.com/veerababu74/veerababu74/blob/output/github-contribution-grid-snake-dark.svg)
-  
+
+<img src="https://img.shields.io/badge/Azure_AI_Engineer-AI--102-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/Azure_AI_Fundamentals-AI--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/Azure_Fundamentals-AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+
 </div>
 
 ---
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=2000&pause=500&color=FFFFFF&center=true&vCenter=true&repeat=false&width=350&lines=%F0%9F%93%AB+Let's+Connect!" alt="Let's Connect"/>
-</p>
-
-<!-- Handshake Animation -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/214644152-52f47eb3-5e31-4f47-8758-05c9468f5596.gif" width="200">
-</p>
+## 📈 GitHub Stats
 
 <div align="center">
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/veerababu-pilli-44b3991b0/)
-  [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/veera_20_10/)
-  
-</div>
 
-<div align="center">
-  
-  ### 💬 "Passionate about solving complex problems using cutting-edge AI technologies!"
-  
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
-  
+<img width="49%" height="195px" src="https://github-readme-stats-eight-theta.vercel.app/api?username=veerababu74&show_icons=true&count_private=true&hide_border=true&title_color=00D9FF&icon_color=7B68EE&text_color=c9d1d9&bg_color=0d1117" alt="GitHub stats"/>
+<img width="41%" height="195px" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=veerababu74&layout=compact&hide_border=true&title_color=00D9FF&text_color=c9d1d9&bg_color=0d1117" alt="Top languages"/>
+
+<img src="https://github-readme-streak-stats-sigma-one.vercel.app/?user=veerababu74&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=veerababu74&custom_title=Contribution%20Graph&bg_color=0d1117&color=00D9FF&line=7B68EE&point=00FFA3&area_color=7B68EE&title_color=FFFFFF&area=true&hide_border=true" alt="Activity Graph" width="100%"/>
+
 </div>
 
 ---
 
+## 🐍 Contribution Snake
+
 <div align="center">
-  
-  ### ⭐ If you like my work, consider giving a star to my repositories!
-  
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you!</b> 😊</em>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/veerababu74/veerababu74/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/veerababu74/veerababu74/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/veerababu74/veerababu74/output/github-contribution-grid-snake-dark.svg">
+</picture>
 
 </div>
 
-<!-- Tech Stack Animation -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="100">
-  <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="100">
-  <img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="100">
-</p>
+---
+
+## 📫 Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/veerababu-pilli-44b3991b0/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pveerababu199966@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/veerababu74)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/veera_20_10/)
+
+### 💬 *"Turning LLMs into reliable, production-ready products."*
+
+⭐ **If you find my work useful, consider giving my repositories a star!**
+
+</div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:00FFA3,100:7B68EE&height=120&section=footer"/>
